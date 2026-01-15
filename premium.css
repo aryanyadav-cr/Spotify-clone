@@ -1,0 +1,297 @@
+ /* --- RESET & VARIABLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Circular', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --spotify-green: #1ed760;
+            --spotify-black: #000000;
+            --spotify-dark-gray: #121212;
+            --spotify-light-gray: #242424;
+            --text-white: #ffffff;
+            --text-gray: #b3b3b3;
+        }
+
+        body {
+            background-color: var(--spotify-dark-gray);
+            color: var(--text-white);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--text-white);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background-color: var(--spotify-black);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            font-weight: 700;
+            font-size: 16px;
+            align-items: center;
+        }
+
+        nav ul li a:hover {
+            color: var(--spotify-green);
+        }
+
+        .nav-separator {
+            color: var(--text-white);
+            font-weight: normal;
+        }
+
+        .header-cta {
+            /* This mimics the top right button visible at 0:00 */
+            display: none; /* Hidden on small screens or if not needed strictly */
+        }
+        
+        /* Visible CTA in header per video */
+        .btn-header {
+             background-color: var(--spotify-green);
+             color: var(--spotify-black);
+             padding: 12px 30px;
+             border-radius: 30px;
+             font-weight: bold;
+             font-size: 14px;
+             transition: transform 0.1s;
+        }
+        
+        .btn-header:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- MAIN CONTENT (Pricing) --- */
+        .pricing-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: var(--spotify-light-gray);
+            border-radius: 10px;
+            padding: 20px; /* Reduced padding to match compact look */
+            width: 300px;
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 60px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            font-size: 16px;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .features-list {
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        .features-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .features-list li i {
+            margin-top: 3px;
+        }
+
+        /* Buttons styles */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 14px 0;
+            border-radius: 30px;
+            font-weight: bold;
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 13px;
+            cursor: pointer;
+            transition: transform 0.1s;
+            margin-bottom: 10px;
+        }
+
+        .btn:hover {
+            transform: scale(1.02);
+        }
+
+        .btn-primary {
+            background-color: var(--spotify-green);
+            color: var(--spotify-black);
+            border: none;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--text-gray);
+            color: var(--text-white);
+        }
+        #premium{
+            background-color: yellow;
+        }
+        .btn-outline:hover {
+            border-color: var(--text-white);
+        }
+        #lite{
+            background-color: rgb(200, 224, 252);
+            color: black;
+        }
+        .terms {
+            font-size: 10px;
+            color: var(--text-gray);
+            text-align: center;
+            margin-top: 10px;
+            line-height: 1.4;
+        }
+
+        .terms a {
+            text-decoration: underline;
+            color: var(--text-gray);
+        }
+
+        /* Highlight specific styling for Standard Card (Middle one in video) */
+        .card.standard {
+            border: 2px solid transparent; 
+        }
+
+        /* "One-time payment" styling */
+        .one-time-pay {
+            background-color: var(--spotify-light-gray); /* Matches card */
+            border: 1px solid white;
+            color: white;
+            text-transform: none;
+            font-size: 14px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--spotify-black);
+            padding: 60px 40px;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .link-column h4 {
+            color: var(--text-gray);
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .link-column ul li {
+            margin-bottom: 15px;
+        }
+
+        .link-column ul li a {
+            color: var(--text-white);
+            font-size: 16px;
+        }
+        
+        .link-column ul li a:hover {
+            color: var(--spotify-green);
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-btn {
+            background-color: #222;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            transition: color 0.2s;
+        }
+
+        .social-btn:hover {
+            color: var(--spotify-green);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: var(--text-gray);
+        }
+
+        .legal-links ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        .legal-links a {
+            color: var(--text-gray);
+        }
+        
+        .legal-links a:hover {
+             color: var(--spotify-green);
+        }

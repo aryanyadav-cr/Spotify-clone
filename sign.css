@@ -1,0 +1,152 @@
+body {
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    color: rgb(255, 255, 255);
+    padding: 0;
+    font-family: sans-serif; /* Applied globally for consistency */
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh; /* changed height to min-height for scroll safety */
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px; /* Added some space at bottom */
+}
+
+form {
+    display: flex; /* Changed from grid to flex column for better spacing control */
+    flex-direction: column;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+/* --- LOGO --- */
+.logo {
+    width: 55px;
+    margin-bottom: 10px; /* Space below logo */
+}
+
+/* --- HEADINGS --- */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 45px; /* Adjusted slightly to fit better */
+    font-weight: bold;
+    margin: 10px 0 30px 0;
+}
+
+h4 {
+    text-align: center;
+    font-size: 16px;
+    margin: 20px 0; /* Space around the "or" */
+    font-weight: normal;
+}
+
+/* --- INPUTS --- */
+input {
+    width: 100%; /* Fill container width */
+    box-sizing: border-box; /* Ensures padding doesn't add to width */
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #5e5e5e; /* Darker grey border */
+    font-size: 16px;
+    background-color: #121212; /* Slightly lighter black for inputs */
+    color: white;
+    margin-bottom: 20px;
+}
+
+input:focus {
+    outline: 2px solid white;
+    border: none;
+}
+
+/* --- BUTTONS --- */
+button {
+    width: 100%; /* Ensures all buttons are same width */
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 15px; /* Reduced padding slightly for better fit */
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 10px; /* Space between buttons */
+}
+
+/* Green "Continue" Button */
+#next {
+    background-color: #1db954;
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#next:hover {
+    transform: scale(1.02); /* Slight zoom effect */
+    background-color: #1ed760;
+}
+
+/* Social Buttons (Google, Apple, Facebook, Mobile) */
+.google, .apple, .mobile, .facebook {
+    border: 1px solid #878787; /* Standard grey border */
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: border-color 0.2s;
+}
+
+.google:hover, .apple:hover, .mobile:hover, .facebook:hover {
+    border-color: white; /* Border turns white on hover */
+}
+
+/* Specific SVG adjustments if needed */
+.google svg, .apple svg, .mobile svg, .facebook svg {
+    /* Ensures icons don't shrink */
+    flex-shrink: 0;
+}
+
+/* --- FOOTER LINKS --- */
+p {
+    text-align: center;
+    color: #b3b3b3;
+    font-size: 16px;
+    margin: 20px 0 10px 0;
+}
+
+a.sign-up {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.sign-up:hover {
+    text-decoration: underline;
+    color: #1db954;
+}
+a.log-in2 {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.log-in2:hover {
+    text-decoration: underline;
+    color: #1db954;
+}
+#link {
+    color: #b3b3b3;
+    font-size: 14px;
+    margin-right: 211px;
+    margin-bottom: 20px;
+    display: inline-block;
+
+}

@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.img{
+   background-image: url('S1.jpeg');
+   background-size: cover;
+   width: 225px;
+   height: 225px;
+   border-radius: 7px;
+   margin-top: 56px;
+}
+.Album{
+    margin-top: 150px;
+    color: white;
+    padding: 0;
+}
+/* .Album h4  {
+    margin: 0;
+    padding: 0;
+}
+.Album p {
+    margin: 5px 0 0 0;
+    padding: 0;
+} */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, 
+                 Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: #121212;
+    margin: 0;
+    padding: 0; 
+}
+
+.album-header {
+    background-color: #145991;
+    color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+.Album-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.Album-title {
+    font-size: 2.75rem;
+    font-weight: 900;
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+}
+
+.Album-meta {
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin: 0;
+}
+.buttoncc{
+    background-color: greenyellow;
+    border-radius: 70%;
+}
+.card-play-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    background-color: #1DB954;
+    border-radius: 50%;
+    color: #121212;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s 
+ease, background-color 0.2s 
+ease;
+}
+/* .play-overlay {
+    position: absolute;
+    top: 70%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background-color: #1DB954;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s 
+ease, visibility 0.3s 
+ease;
+} */
+.nav-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.right-controls {
+    gap: 8px;
+}
+
+.list-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Base style for all icon buttons */
+.icon-button {
+    background-color: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* #add-item{
+    margin-right: 70vw;
+} */
+
+/* Specific style for the circular PLUS button */
+.plus-button {
+    border: 2px solid #e0e0e0;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.8rem;
+    font-weight: 300;
+    padding-bottom: 2px; 
+}
+
+/* Specific style for the MORE (...) button */
+.more-button {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Specific style for the LIST (hamburger) button */
+.list-button {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 4px;
+}
+
+/* The individual lines of the hamburger icon */
+.hamburger-line {
+    width: 20px;
+    height: 2px;
+    background-color: #e0e0e0;
+}
+
+ .title{
+    width: auto;
+    background: linear-gradient(rgb(18, 18, 19), rgb(7,7, 7) );
+   gap: 6px;
+    padding: 2px 10px;
+    color: white;
+    display: grid;
+ }
+ .title1{
+    width: auto;
+    background: linear-gradient(rgb(15, 15, 14), rgb(7, 7, 7) );
+    height: 55px;
+    padding: 2px 10px;
+    color: white;
+    display: grid;
+    gap: 12px;
+ }
+#agsh{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 0;
+    }
+/* #sfg{
+        margin-right: 950px;
+} */
+.nav-group{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.songname1{
+    
+    display: flex;
+    width: 90%;
+    
+    gap: 20px;
+}
+.line{
+    border-bottom: 1px solid rgb(124, 124, 124);
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+#color {
+    /* Change 'green' to the dark background color */
+    background-color: #121212; 
+    padding: 0;
+    height: auto;
+}
+
+.playcc {
+    /* Remove the specific gradient here so it looks transparent or seamless */
+    background-color: #121212; 
+    color: #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+}
+.box23 {
+    padding: 10px;
+    /* This creates the fade from Green to Dark Grey */
+    background: linear-gradient(to bottom, #058f62, #121212);
+    display: flex;
+    gap: 20px;
+    /* Ensure it blends into the next section */
+    margin-bottom: 0; 
+}
